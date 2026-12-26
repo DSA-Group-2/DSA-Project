@@ -56,7 +56,7 @@ public class Enemy : MonoBehaviour
     {
         CanSeePlayer();
         currentState = stateMachine.activeState.ToString();
-        debugsphere.transform.position = lastKnowPos;
+        if (debugsphere != null) debugsphere.transform.position = lastKnowPos;
 
     }
 
