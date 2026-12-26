@@ -14,14 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.ProBuilder.Editor::UnityEditor.ProBuilder.MaterialPalette
   array:
   - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
-  - {fileID: 2100000, guid: 53995817d5bffa54cbac3d89b691c180, type: 2}
+  - {fileID: 2100000, guid: a1e8f4b737e658b4db207289181062e6, type: 2}
   - {fileID: 2100000, guid: 2921ad4e892600e4f9f73ec69db2736f, type: 2}
   - {fileID: 2100000, guid: 42659cbc7d83c0345a7234568a62bea5, type: 2}
-  - {fileID: 2100000, guid: 6a75c4facb181c04a891b670390c4090, type: 2}
+  - {fileID: 2100000, guid: 33935ca886677a04a8b492c711e14e4c, type: 2}
   - {fileID: 2100000, guid: edb84a1c83ac7584f9a224dd10d9f54a, type: 2}
   - {fileID: 2100000, guid: 9166033b00e6a8c4aa9edeab08ce53b9, type: 2}
-  - {fileID: 2100000, guid: 378c9a7ae5acca94984245d4320cdf81, type: 2}
-  - {fileID: 2100000, guid: f1dc313128373db40afb96194d3b6e3f, type: 2}
-  - {fileID: 2100000, guid: b7eb8bf61c72d094596e1c6ac135aebf, type: 2}
+  - {fileID: 2100000, guid: 6b16b0a1b8adca648a602602c46e85ef, type: 2}
+  - {fileID: 2100000, guid: a5fc5ea2ef00dd24a85aed4f9c67f5a5, type: 2}
+  - {fileID: 2100000, guid: 0ac818a66911ad144961ddb73cc5e9cb, type: 2}
+  - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
