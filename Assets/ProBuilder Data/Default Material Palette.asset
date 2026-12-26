@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f1ca63a91b17724bbd99c8fa67e0180, type: 3}
+  m_Name: Default Material Palette
+  m_EditorClassIdentifier: Unity.ProBuilder.Editor::UnityEditor.ProBuilder.MaterialPalette
+  array:
+  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+  - {fileID: 2100000, guid: 53995817d5bffa54cbac3d89b691c180, type: 2}
+  - {fileID: 2100000, guid: 2921ad4e892600e4f9f73ec69db2736f, type: 2}
+  - {fileID: 2100000, guid: 42659cbc7d83c0345a7234568a62bea5, type: 2}
+  - {fileID: 2100000, guid: 6a75c4facb181c04a891b670390c4090, type: 2}
+  - {fileID: 2100000, guid: edb84a1c83ac7584f9a224dd10d9f54a, type: 2}
+  - {fileID: 2100000, guid: 9166033b00e6a8c4aa9edeab08ce53b9, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
