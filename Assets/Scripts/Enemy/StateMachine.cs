@@ -7,12 +7,12 @@ public class StateMachine : MonoBehaviour
 {
 
     public BaseState activeState;
-    public PatrolState patrolState;
+    //public PatrolState patrolState;
     public void Initialise()
     {
         //setup default state.
-        patrolState = new PatrolState();
-        ChangeState(patrolState);
+        //patrolState = new PatrolState();
+        ChangeState(new PatrolState());
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

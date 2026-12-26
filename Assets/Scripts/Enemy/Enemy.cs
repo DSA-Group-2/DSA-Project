@@ -9,19 +9,34 @@ public class Enemy : MonoBehaviour
 {
     private StateMachine stateMachine;
     private NavMeshAgent agent;
+    private GameObject player;
+
+    private Vector3 lastKnowPos;
 
     public NavMeshAgent Agent { get => agent; }
+    public GameObject Player { get => player; }
 
+    public Vector3 LastKnowPos { get => lastKnowPos; set => lastKnowPos = value; }
+
+    public Path path;
+    public GameObject debugsphere;
+
+    [Header("Sight Values")]
+    public float sightDistance = 20f;
+    public float fieldofView = 85f;
+
+    //Para que el rayo salga desde los ojos del enemigo y no desde el suelo.
+    public float eyeHeight;
+
+    [Header("Weapon Values")]
+
+    public Transform gunBarrel;
+    [Range(0.1f, 10f)]
+    public float fireRate;
     //Just for debugging
     [SerializeField]
 
     private string currentState;
-    public Path path;
-    private GameObject player;
-    public float sightDistance = 20f;
-    public float fieldofView = 85f;
-
-    public float eyeHeight;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -40,7 +55,9 @@ public class Enemy : MonoBehaviour
     void Update()
     {
         CanSeePlayer();
-        
+        currentState = stateMachine.activeState.ToString();
+        debugsphere.transform.position = lastKnowPos;
+
     }
 
     public bool CanSeePlayer()
@@ -50,14 +67,14 @@ public class Enemy : MonoBehaviour
             //is the player close enough to be seen?
             if (Vector3.Distance(transform.position, player.transform.position) < sightDistance)
             {
-                Vector3 targetDirection = player.transform.position - transform.position;
-                float angleToPlayer = Vector3.Angle(targetDirection, transform.forward);
+                Vector3 targetDirection = player.transform.position - transform.position - (Vector3.up * eyeHeight);
+                float angleToPlayer = Vector3.Angle(targetDirection, transform.forward);    
 
                 //target directions corresponds to the player.
 
                 if (angleToPlayer >= -fieldofView && angleToPlayer <= fieldofView)
                 {
-                    Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight) , targetDirection);
+                    Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight), targetDirection);
                     RaycastHit hitInfo = new RaycastHit();
                     if(Physics.Raycast(ray, out hitInfo, sightDistance))
                     {
@@ -71,7 +88,7 @@ public class Enemy : MonoBehaviour
                 }
             }
         }
-
+            
         return false;
 
     }
