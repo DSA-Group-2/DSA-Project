@@ -6,16 +6,19 @@ public class PlayerCombat : MonoBehaviour
 {
     public Weapon currentWeapon;
 
-    private bool isShooting;
+    private bool isFiring;
     private bool isAiming;
 
     //timers to lerp between our firing positions
     private float hipFireTimer;
     private float aimFireTimer;
-
+ 
+    private float nextTimeFire;
+    public TrailRenderer bulletTrail;
+    public GameObject hitEffect;
 
     public bool IsAiming { get => isAiming; set => isAiming = value; }
-    public bool IsShooting { get => isShooting; set => isShooting = value; }
+    public bool IsFiring { get => isFiring; set => isFiring = value; }
 
     private PlayerLook look;
 
@@ -33,26 +36,63 @@ public class PlayerCombat : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(IsShooting)
-        {
-            Shoot();
-        }
 
-        if (IsAiming)
+        if (currentWeapon != null)
         {
-            AimDownSights();
-        }
+            if (IsAiming)
+            {
+                AimDownSights();
+            }
 
-        else
-        {
-            ReturnToHip();
+            else
+            {
+                ReturnToHip();
+            }
+
+            if (!currentWeapon.automaticFire)
+
+            {
+                return;
+            }
+
+            if (IsFiring && Time.time >= nextTimeFire)
+            {
+                // Calculate the next time the weapon can fire based on its fire rate
+                nextTimeFire = Time.time + 1f / currentWeapon.fireRate;
+                Fire();
+            }
+
         }
 
     }
 
-    public void Shoot()
+    public void StartFiring()
+    {
+        if (currentWeapon != null)
+        {
+            if (!currentWeapon.automaticFire)
+            {
+                Fire();
+            }
+
+            else
+            {
+                IsFiring = true;
+            }
+        }
+
+        IsFiring = true;
+    }
+
+    public void StopFiring()
+    {
+        IsFiring = false;
+    }
+
+    public void Fire()
     {
         Debug.Log("Pew Pew!");
+        currentWeapon.StandardFire(look.cam, this);
     }
 
     public void AimDownSights()

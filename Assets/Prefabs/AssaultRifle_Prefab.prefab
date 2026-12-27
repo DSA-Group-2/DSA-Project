@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4002252320353448091
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6432754677289938637}
+  m_Layer: 0
+  m_Name: BulletSpawnLocation
+  m_TagString: Untagged
+  m_Icon: {fileID: -5487077368411116049, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6432754677289938637
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4002252320353448091}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.46, z: 0.831}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3700004787821595394}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &3806588133439745257
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -58,12 +89,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6432754677289938637}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1371092048381495128}
   m_SourcePrefab: {fileID: 100100000, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
+--- !u!4 &3700004787821595394 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
+  m_PrefabInstance: {fileID: 3806588133439745257}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &4040536374899216824 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
@@ -82,7 +121,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   weaponName: Assault Rifle
-  damage: 20
-  shotInterval: 0.3
+  damage: 10
+  automaticFire: 1
+  fireRate: 12
+  bulletSpeed: 100
+  flance: 0
+  bulletSpawnLocation: {fileID: 6432754677289938637}
   hipPostion: {x: 0.241, y: -0.605, z: 0.295}
   aimPosition: {x: 0, y: -0.573, z: 0.229}
+  muzzleFlash: {fileID: 4937712785859052738, guid: 5f1f703432d867d45bc843c8d1462ede, type: 3}

@@ -46871,6 +46871,32 @@ PrefabInstance:
       addedObject: {fileID: 692977733}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f15a52a1428cd63429b441c12035b219, type: 3}
+--- !u!1 &905802776 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4177713082355681888, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+  m_PrefabInstance: {fileID: 1657838874}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &905802781
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 905802776}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &906147166
 GameObject:
   m_ObjectHideFlags: 0
@@ -78546,6 +78572,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCombat
   currentWeapon: {fileID: 0}
+  bulletTrail: {fileID: 5082038522921600788, guid: dfa0f707fa41d01428721ac75b81714f, type: 3}
+  hitEffect: {fileID: 962928996328622375, guid: 974442c2a191cba4c83b3aa7441aa1a8, type: 3}
 --- !u!1 &1304300683
 GameObject:
   m_ObjectHideFlags: 0
@@ -99151,10 +99179,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1803901678098691587, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 2071353051301557802, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
     - target: {fileID: 2338098580738665132, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
       propertyPath: path
       value: 
       objectReference: {fileID: 1703401980}
+    - target: {fileID: 2338098580738665132, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: health
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 2515964857945320428, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.18
@@ -99199,10 +99239,33 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cubert
       objectReference: {fileID: 0}
+    - target: {fileID: 4177713082355681888, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 6253450467994323207, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 8394361783494850075, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 8512977174733739679, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 8637193667898414235, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4177713082355681888, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 905802781}
   m_SourcePrefab: {fileID: 100100000, guid: 63aada1f1f4117948bf6cbd4c70836aa, type: 3}
 --- !u!1 &1676988582 stripped
 GameObject:

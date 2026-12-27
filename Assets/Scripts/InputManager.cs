@@ -33,8 +33,8 @@ public class InputManager : MonoBehaviour
         onFoot.Sprint.performed += ctx => motor.Sprint();
         onFoot.Crouch.performed += ctx => motor.Crouch();
 
-        onFoot.Fire.performed += ctx => combat.IsShooting = true;
-        onFoot.Fire.canceled += ctx => combat.IsShooting = false;
+        onFoot.Fire.performed += ctx => combat.StartFiring();
+        onFoot.Fire.canceled += ctx => combat.StopFiring();
 
         onFoot.Aim.performed += ctx => combat.IsAiming = true;
         onFoot.Aim.canceled += ctx => combat.IsAiming = false;
