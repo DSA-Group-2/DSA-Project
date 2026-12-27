@@ -12,6 +12,5 @@ public class Weapon : MonoBehaviour
     public Vector3 aimPosition;
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
 
 }

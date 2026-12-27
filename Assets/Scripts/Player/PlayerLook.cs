@@ -23,4 +23,10 @@ public class PlayerLook : MonoBehaviour
         transform.Rotate(Vector3.up * (mouseX) * xSensitivity);
 
     }
+
+    public void SetSensitivity(float x, float y)
+    {
+        xSensitivity = x;
+        ySensitivity = y;
+    }
 }
