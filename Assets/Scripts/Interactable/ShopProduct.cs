@@ -26,7 +26,7 @@ public class ShopProduct : Interactable
         StartCoroutine(Upload());
     }
 
-    IEnumerator Upload()
+    IEnumerator Upload()  // https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/networking/unitywebrequest/post
     {
         string json = "{\"dni\":\"" + machine.username + "\",\"productList\":{\"" + productId + "\":1}}";
         using (UnityWebRequest www = UnityWebRequest.Post(machine.uri + "/user/order", json, "application/json"))

@@ -22672,22 +22672,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 923518e31d802114b9bebf99c2879265, type: 3}
   m_PrefabInstance: {fileID: 734243582}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &529537616
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 529537614}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 851f378fcaeabf34b82ff25950133e9a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VendingMachine
-  useEvents: 0
-  promptMessage: 
-  coinsText: {fileID: 971497651}
-  coins: 10
 --- !u!64 &529537617
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -31156,6 +31140,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: -1932512730483681920, guid: 923518e31d802114b9bebf99c2879265, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.029
+      objectReference: {fileID: 0}
+    - target: {fileID: -1932512730483681920, guid: 923518e31d802114b9bebf99c2879265, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0
+      objectReference: {fileID: 0}
     - target: {fileID: -1061026536939150431, guid: 923518e31d802114b9bebf99c2879265, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -31268,9 +31260,6 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 923518e31d802114b9bebf99c2879265, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 529537616}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 923518e31d802114b9bebf99c2879265, type: 3}
       insertIndex: -1
       addedObject: {fileID: 529537617}
@@ -45502,6 +45491,8 @@ MonoBehaviour:
   promptMessage: 
   coinsText: {fileID: 971497651}
   coins: 10
+  uri: http://localhost:8080/dsaApp
+  username: ElChavalPeca
 --- !u!43 &1013996306
 Mesh:
   m_ObjectHideFlags: 0
