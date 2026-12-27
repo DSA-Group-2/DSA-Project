@@ -27,6 +27,14 @@ public class PlayerLook : MonoBehaviour
         transform.Rotate(Vector3.up * (mouseX) * xSensitivity);
 
     }
+
+
+    public void SetSensitivity(float x, float y)
+    {
+        xSensitivity = x;
+        ySensitivity = y;
+    }
+
     void Update()
     {
         if (!turning) return;
@@ -46,5 +54,6 @@ public class PlayerLook : MonoBehaviour
         camGoal = Quaternion.Euler(goal.x, 0f, 0f);         // arriba y abajo
         xRotation = Mathf.DeltaAngle(0f, goal.x);
         turning = true;
+
     }
 }

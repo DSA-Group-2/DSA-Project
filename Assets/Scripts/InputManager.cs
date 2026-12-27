@@ -12,6 +12,9 @@ public class InputManager : MonoBehaviour
 
     private PlayerMotor motor;
     private PlayerLook look;
+    private PlayerCombat combat;
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -20,12 +23,23 @@ public class InputManager : MonoBehaviour
         onFoot = PlayerInput.OnFoot;
         motor = GetComponent<PlayerMotor>();
         look = GetComponent<PlayerLook>();
+        combat = GetComponent<PlayerCombat>();
+
+
         onFoot.Jump.performed += ctx => motor.Jump();
         //onFoot.Jump.started += ctx => motor.Jump();
         //onFoot.Jump.canceled += ctx => motor.Jump();
 
         onFoot.Sprint.performed += ctx => motor.Sprint();
         onFoot.Crouch.performed += ctx => motor.Crouch();
+
+        onFoot.Fire.performed += ctx => combat.StartFiring();
+        onFoot.Fire.canceled += ctx => combat.StopFiring();
+
+        onFoot.Aim.performed += ctx => combat.IsAiming = true;
+        onFoot.Aim.canceled += ctx => combat.IsAiming = false;
+
+
     }
 
     private void FixedUpdate()
