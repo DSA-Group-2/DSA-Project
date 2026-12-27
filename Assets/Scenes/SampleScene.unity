@@ -31317,6 +31317,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -4725879257454549267, guid: 923518e31d802114b9bebf99c2879265, type: 3}
       insertIndex: -1
       addedObject: {fileID: 665474984}
+    - targetCorrespondingSourceObject: {fileID: -6072474922644142878, guid: 923518e31d802114b9bebf99c2879265, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1357638708}
+    - targetCorrespondingSourceObject: {fileID: -6072474922644142878, guid: 923518e31d802114b9bebf99c2879265, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1357638709}
   m_SourcePrefab: {fileID: 100100000, guid: 923518e31d802114b9bebf99c2879265, type: 3}
 --- !u!43 &739181081
 Mesh:
@@ -60092,6 +60098,48 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1357638704 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6072474922644142878, guid: 923518e31d802114b9bebf99c2879265, type: 3}
+  m_PrefabInstance: {fileID: 734243582}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1357638708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357638704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872151fdfd91c4740b16ef9da8193448, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrayDoor
+  useEvents: 0
+  promptMessage: 
+  openAngle: 90
+  speed: 180
+--- !u!65 &1357638709
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357638704}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5740001, y: 0.24200001, z: 0.020000014}
+  m_Center: {x: 0.0000000017937273, y: -0.121, z: 0.004000123}
 --- !u!43 &1364479089
 Mesh:
   m_ObjectHideFlags: 0
