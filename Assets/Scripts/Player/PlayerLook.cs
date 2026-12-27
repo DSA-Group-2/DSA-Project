@@ -5,8 +5,8 @@ public class PlayerLook : MonoBehaviour
 {
     public Camera cam;
     private float xRotation = 0f;
-    private float xSensitivity = 0.06f;
-    private float ySensitivity = 0.06f;
+    private float xSensitivity = 0.15f;
+    private float ySensitivity = 0.15f;
 
     public void ProcessLook(Vector2 input)
     {
