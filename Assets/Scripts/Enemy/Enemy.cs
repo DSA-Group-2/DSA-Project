@@ -19,7 +19,11 @@ public class Enemy : MonoBehaviour
     public Vector3 LastKnowPos { get => lastKnowPos; set => lastKnowPos = value; }
 
     public Path path;
-    public GameObject debugsphere;
+    //public GameObject debugsphere;
+
+    [Header("Health")]
+    public float health;
+
 
     [Header("Sight Values")]
     public float sightDistance = 20f;
@@ -56,9 +60,26 @@ public class Enemy : MonoBehaviour
     {
         CanSeePlayer();
         currentState = stateMachine.activeState.ToString();
-        if (debugsphere != null) debugsphere.transform.position = lastKnowPos;
+        //if (debugsphere != null) debugsphere.transform.position = lastKnowPos;
 
     }
+
+    public void TakeDamage(float damage)
+    {
+        health -= damage;
+
+        if (health <= 0)
+        {
+            onDeath();
+        }
+
+    }
+
+    public void onDeath()
+    {
+        Destroy(gameObject);
+    }
+
 
     public bool CanSeePlayer()
     {
