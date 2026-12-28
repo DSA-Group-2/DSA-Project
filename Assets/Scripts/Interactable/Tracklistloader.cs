@@ -2,10 +2,13 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Networking;
+using Newtonsoft.Json.Linq;
 
 public class TrackListLoader : MonoBehaviour
 {
-    public string API_URL = "http://localhost:8080/dsaApp/tracks";
+    //public string API_URL = "http://localhost:8080/dsaApp/tracks";
+    [System.NonSerialized] public string API_URL = "https://dsa2.upc.edu/dsaApp/product";
+
 
     public TextMeshProUGUI container;
 
@@ -37,9 +40,9 @@ public class TrackListLoader : MonoBehaviour
     }
 
     // Aquesta és la funció que s'ha d'afegir a "On Interact ()" del cub.
-    // 1a interacció: mostra el panell i carrega els tracks.
+    // 1a interacció: mostra el panell i carrega els products.
     // 2a interacció: amaga el panell.
-    public void FetchTracks()
+    public void FetchProducts()
     {
         if (panel != null && panel.activeSelf)
         {
@@ -48,13 +51,13 @@ public class TrackListLoader : MonoBehaviour
         }
 
         if (panel != null) panel.SetActive(true);
-        if (!loading) StartCoroutine(FetchTracksCoroutine());
+        if (!loading) StartCoroutine(FetchProductsCoroutine());
     }
 
-    private IEnumerator FetchTracksCoroutine()
+    private IEnumerator FetchProductsCoroutine()
     {
         loading = true;
-        container.text = "<color=#333333>carregant canciones...</color>";
+        container.text = "<color=#333333>Loading products...</color>";
 
         using (UnityWebRequest response = UnityWebRequest.Get(API_URL))
         {
@@ -62,30 +65,30 @@ public class TrackListLoader : MonoBehaviour
 
             if (response.result != UnityWebRequest.Result.Success)
             {
-                Debug.LogError("Error al cargar tracks: " + response.error);
+                Debug.LogError("Error al cargar products: " + response.error);
                 container.text = "<color=red><align=center>No se pudo conectar con la API en "
                                  + API_URL + "</align></color>";
             }
             else
             {
 
-                string json = "{\"tracks\":" + response.downloadHandler.text + "}";
-                TrackList data = JsonUtility.FromJson<TrackList>(json);
+                string json = "{\"products\":" + response.downloadHandler.text + "}";
+                ProductList data = JsonUtility.FromJson<ProductList>(json);
 
                 // container.innerHTML = "";
-                string html = "<size=130%><b><color=#007BFF>Lista de Canciones</color></b></size>\n\n";
+                string html = "<size=130%><b><color=#007BFF>List of Products</color></b></size>\n\n";
 
                 
-                foreach (Track track in data.tracks)
+                foreach (Product product in data.products)
                 {
-                    string title = string.IsNullOrEmpty(track.title) ? "Unknown Track" : track.title;
-                    string singer = string.IsNullOrEmpty(track.singer) ? "Unknown Artist" : track.singer;
-                    string id = track.id == null ? "" : track.id.ToUpper();
+                    string name = string.IsNullOrEmpty(product.name) ? "Unknown Product" : product.name;
+                    string price = product.price.ToString("0.##");
+                    string id = product.id == null ? "" : product.id.ToUpper();
 
-                    html += "<size=120%><b><color=#1A1A1A>" + title + "</color></b></size>\n";   // <h3>
-                    html += "<color=#666666>" + singer + "</color>\n";                           // <p>
+                    html += "<size=120%><b><color=#1A1A1A>" + name + "</color></b></size>\n";
+                    html += "<color=#666666>" + price + " coins</color>\n";
                     html += "<size=70%><color=#888888><mark=#F0F2F5AA> REF: " + id
-                            + " </mark></color></size>\n\n";                                      // <small>
+                            + " </mark></color></size>\n\n";
                 }
 
                 container.text = html;
@@ -97,15 +100,15 @@ public class TrackListLoader : MonoBehaviour
 }
 
 [System.Serializable]
-public class Track
+public class Product
 {
     public string id;
-    public string title;
-    public string singer;
+    public string name;
+    public float price;
 }
 
 [System.Serializable]
-public class TrackList
+public class ProductList
 {
-    public Track[] tracks;
+    public Product[] products;
 }

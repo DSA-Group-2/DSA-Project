@@ -13,13 +13,14 @@ public class Inventory : MonoBehaviour
     private bool isOpen;
 
     public float coins;
-    public string uri = "http://localhost:8080/dsaApp";  // por ahora (he tenido que crear tunel)
+    //public string uri = "http://localhost:8080/dsaApp";  // por ahora (he tenido que crear tunel)
+    [System.NonSerialized] public string uri = "https://dsa2.upc.edu/dsaApp";  
     public string username = "ElChavalPeca";   // de prueba
 
     [System.Serializable]
     public class Item
     {
-        public string name;     // lo que se ve
+        public string name;     // lo que se veMe espero?
         public string id;       // código de la tienda
         public int count;       // cuántos tengo
     }

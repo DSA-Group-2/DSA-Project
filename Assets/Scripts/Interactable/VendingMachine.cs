@@ -11,7 +11,8 @@ public class VendingMachine : Interactable
     public TextMeshProUGUI coinsText;
 
     public float coins;
-    public string uri = "http://localhost:8080/dsaApp";  // por ahora (he tenido que crear tunel)
+    //public string uri = "http://localhost:8080/dsaApp";  // por ahora (he tenido que crear tunel)
+    [System.NonSerialized] public string uri = "https://dsa2.upc.edu/dsaApp";  
     public string username = "ElChavalPeca";   // de prueba
 
     // get para leer las monedas que tiene el usuario. (maquina)
