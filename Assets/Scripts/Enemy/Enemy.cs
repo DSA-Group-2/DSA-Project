@@ -5,6 +5,15 @@ using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
 
+
+public enum EnemyType
+{
+    Robot,
+    Zombie,
+    Ghost,
+
+}
+
 public class Enemy : MonoBehaviour
 {
     private StateMachine stateMachine;
@@ -20,6 +29,40 @@ public class Enemy : MonoBehaviour
 
     public Path path;
     //public GameObject debugsphere;
+
+    [Header("Type")]
+    public EnemyType type;
+
+    [Header("Ataque de cerca (zombie)")]
+    public float chaseSpeed = 5.5f; //velocidad del zombie cuando persigue al jugador
+    public float hitDamage = 15f;   //daño que hace el zombie al jugador
+
+    [Header("Lanzar cosas (fantasma)")]
+    public float throwSpeed = 12f;      //velocidad del objeto lanzado
+
+    public BaseState CreateAttackState()
+    {
+        if (type == EnemyType.Robot)
+        {
+            return new AttackState();
+        }
+
+        else if (type == EnemyType.Zombie)
+        {
+            return new ChaseAttackState();
+        }
+        else if (type == EnemyType.Ghost)
+        {
+            return new ThrowAttackState();
+        }
+        else
+        {
+            return null;
+        }
+
+    }
+
+
 
     [Header("Health")]
     public float health;
@@ -41,6 +84,12 @@ public class Enemy : MonoBehaviour
     [SerializeField]
 
     private string currentState;
+
+
+
+
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

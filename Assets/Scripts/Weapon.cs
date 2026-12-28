@@ -53,11 +53,18 @@ public class Weapon : MonoBehaviour
         // Check to see what we hit 
         trail.transform.position = hit.point;
 
-        if(hit.collider.CompareTag("Enemy"))
+        if (hit.collider == null)
+        {
+            Destroy(trail.gameObject);
+            yield break;
+        }
+
+        if (hit.collider.CompareTag("Enemy"))
         {
             Enemy enemy = hit.transform.root.GetComponent<Enemy>();
             enemy.TakeDamage(damage);
         }
+
 
         else
         {
