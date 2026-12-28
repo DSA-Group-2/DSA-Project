@@ -4962,7 +4962,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 85200146}
         m_TargetAssemblyTypeName: TrackListLoader, Assembly-CSharp
-        m_MethodName: FetchTracks
+        m_MethodName: FetchProducts
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5092,7 +5092,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5aed96713b16dd44cae7294ad1be8350, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrackListLoader
-  API_URL: http://localhost:8080/dsaApp/tracks
   container: {fileID: 1046830595}
   panel: {fileID: 1179719447}
   height: 2
@@ -7281,10 +7280,10 @@ RectTransform:
   - {fileID: 301839369}
   m_Father: {fileID: 706372256}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 36}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 350, y: -96}
+  m_SizeDelta: {x: 540, y: 36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &133987927
 MonoBehaviour:
@@ -57859,10 +57858,10 @@ RectTransform:
   - {fileID: 1872742387}
   m_Father: {fileID: 706372256}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 36}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 350, y: -58}
+  m_SizeDelta: {x: 540, y: 36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &922947284
 MonoBehaviour:
@@ -64803,7 +64802,6 @@ MonoBehaviour:
   promptMessage: 
   coinsText: {fileID: 971497651}
   coins: 10
-  uri: http://localhost:8080/dsaApp
   username: ElChavalPeca
 --- !u!1001 &1013687962
 PrefabInstance:
@@ -66571,9 +66569,9 @@ MonoBehaviour:
   m_fontSize: 24
   m_fontSizeBase: 24
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 8
+  m_fontSizeMax: 40
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
@@ -77916,7 +77914,7 @@ RectTransform:
   m_GameObject: {fileID: 1179719447}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.005, y: 0.005, z: 0.005}
+  m_LocalScale: {x: 0.005, y: 0.0050045, z: 0.005}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1878955211}
@@ -77925,8 +77923,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 400, y: 500}
+  m_AnchoredPosition: {x: -0.39, y: 1.51}
+  m_SizeDelta: {x: 500, y: 700}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!65 &1180233037
 BoxCollider:
@@ -92103,7 +92101,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Inventory
   panel: {fileID: 1844598626}
   coins: 0
-  uri: http://localhost:8080/dsaApp
   username: ElChavalPeca
   items:
   - name: "Botiqu\xEDn"
@@ -93730,7 +93727,6 @@ MonoBehaviour:
   promptMessage: 
   coinsText: {fileID: 971497651}
   coins: 10
-  uri: http://localhost:8080/dsaApp
   username: ElChavalPeca
 --- !u!1 &1324827279
 GameObject:
@@ -118564,10 +118560,10 @@ RectTransform:
   - {fileID: 111459318}
   m_Father: {fileID: 706372256}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 36}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 350, y: -134}
+  m_SizeDelta: {x: 540, y: 36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1715192896
 MonoBehaviour:
@@ -133583,16 +133579,16 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1878955210}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 9.5}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1179719451}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 9, y: 3}
-  m_SizeDelta: {x: 400, y: 500}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1878955212
 MonoBehaviour:
