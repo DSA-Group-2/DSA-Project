@@ -61,7 +61,8 @@ public class Weapon : MonoBehaviour
 
         if (hit.collider.CompareTag("Enemy"))
         {
-            Enemy enemy = hit.transform.root.GetComponent<Enemy>();
+            //Enemy enemy = hit.transform.root.GetComponent<Enemy>();
+            Enemy enemy = hit.collider.GetComponentInParent<Enemy>();
             enemy.TakeDamage(damage);
             GameObject sparks = Instantiate(hitEffect, hit.point, Quaternion.identity);
 
