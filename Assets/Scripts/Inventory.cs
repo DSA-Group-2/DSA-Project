@@ -13,7 +13,8 @@ public class Inventory : MonoBehaviour
     private bool isOpen;
 
     public float coins;
-    public string uri = "http://localhost:8080/dsaApp";
+
+    [System.NonSerialized] public string uri = "https://dsa2.upc.edu/dsaApp";
     public string username = "ElChavalPeca";
     public Transform grid;      // el objeto Grid padre de los huecos
 
@@ -22,10 +23,12 @@ public class Inventory : MonoBehaviour
     [System.Serializable]
     public class Item
     {
+
         public string name;
         public Sprite icon;
         public string id;
         public int count;    
+
     }
     public Item[] InventoryItems;
     public TextMeshProUGUI itemsText;
@@ -88,7 +91,7 @@ public class Inventory : MonoBehaviour
         for (int i = slot; i < grid.childCount; i++)
         {
             Transform hueco = grid.GetChild(i);
-            hueco.Find("Icon").GetComponent<Image>().enabled = false;   // hueco vacío
+            hueco.Find("Icon").GetComponent<Image>().enabled = false;   // hueco vacï¿½o
             hueco.Find("Count").GetComponent<TMP_Text>().text = "";
         }
     }

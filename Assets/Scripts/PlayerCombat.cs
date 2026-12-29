@@ -114,6 +114,7 @@ public class PlayerCombat : MonoBehaviour
     public void ReturnToHip()
     {
         Debug.Log("HipFire");
+        look.SetSensitivity(0.3f, 0.3f);
         aimFireTimer = 0;
         hipFireTimer += Time.deltaTime;
         float p = hipFireTimer / 1; //gives a 0-> 1 value where 0 = 0% and 1 = 100%. 

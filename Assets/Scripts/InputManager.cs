@@ -63,11 +63,15 @@ public class InputManager : MonoBehaviour
     private void OnEnable()
     {
         onFoot.Enable();
+
+        Cursor.lockState = CursorLockMode.Locked;
+
     }
 
     private void OnDisable()
     {
         onFoot.Disable();
+        Cursor.lockState = CursorLockMode.None;
     }
 
 }
