@@ -30,7 +30,7 @@ public class Pickup : Interactable
 
     IEnumerator Upload()  // https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/networking/unitywebrequest/post
     {
-        string url = uri + "/user/" + username + "/item/" + id;
+        string url = uri + "/user/" + username + "/item/" + id + "/poner";
         string json = "{\"username\":\"" + username + "\",\"item\":\"" + id + "\"}";
         using (UnityWebRequest www = UnityWebRequest.Post(url, json, "application/json"))
         {

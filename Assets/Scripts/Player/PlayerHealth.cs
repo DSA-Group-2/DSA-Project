@@ -14,6 +14,8 @@ public class PlayerHealth : MonoBehaviour
     private float health;
     private float lerpTimer;
 
+    private float holdTimer;
+
     [Header("Health Bar")]
     public float maxHealth = 100;
     public float chipSpeed = 2f;
@@ -57,6 +59,20 @@ public class PlayerHealth : MonoBehaviour
         health = Mathf.Clamp(health, 0, maxHealth);
         UpdateHealthUI();
 
+        if (Keyboard.current.gKey.isPressed)
+        {
+            holdTimer += Time.deltaTime;
+            if (holdTimer >= 3f)    // durante 3 segundos
+            {
+                UseBotiquin();
+                holdTimer = 0f;
+            }
+        }
+        else
+        {
+            holdTimer = 0f;
+        }
+
         /*if (overlay.color.a > 0)
         {
             if (health <30)
@@ -91,7 +107,16 @@ public class PlayerHealth : MonoBehaviour
                 vignette.intensity.value = Mathf.Lerp(vignette.intensity.value, 0f, Time.deltaTime * fadespeed);
             }
         }
+
     }
+
+    void UseBotiquin()
+    {
+        Inventory inv = GetComponent<Inventory>();
+        if (inv != null && inv.Remove("B1"))
+            RestoreHealth(30);
+    }
+
 
     public void UpdateHealthUI()
     {

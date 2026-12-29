@@ -103,6 +103,31 @@ public class Inventory : MonoBehaviour
             }
     }
 
+    public bool Remove(string id)
+    {
+        foreach (Item item in InventoryItems)
+        {
+            if (item.id == id && item.count > 0)
+            {
+                item.count--;
+                StartCoroutine(RemoveItem(id));
+                return true;
+            }
+        }
+        return false;
+    }
+
+    IEnumerator RemoveItem(string id)
+    {
+        string url = uri + "/user/" + username + "/item/" + id + "/quitar";
+        using (UnityWebRequest www = UnityWebRequest.Post(url, "", "application/json"))
+        {
+            yield return www.SendWebRequest();
+            if (www.result != UnityWebRequest.Result.Success)
+                Debug.LogError(www.error);
+        }
+    }
+
     IEnumerator GetRequest(string uri)
     {
         using (UnityWebRequest webRequest = UnityWebRequest.Get(uri))
