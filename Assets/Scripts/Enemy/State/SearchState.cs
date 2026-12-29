@@ -14,10 +14,13 @@ public class SearchState : BaseState
     {
         if(enemy.CanSeePlayer())
         {
-            stateMachine.ChangeState(new AttackState());
+            stateMachine.ChangeState(enemy.CreateAttackState());
+            return;
         }
 
-        if (enemy.Agent.remainingDistance < enemy.Agent.stoppingDistance)
+
+        //if (enemy.Agent.remainingDistance < enemy.Agent.stoppingDistance)
+        if (enemy.Agent.remainingDistance < 0.2f)
         {
             searchTimer += Time.deltaTime;
             moveTimer += Time.deltaTime;
@@ -28,7 +31,7 @@ public class SearchState : BaseState
                 moveTimer = 0f;
             }
 
-            if (searchTimer > 10)
+            if (searchTimer > 6)
             {
                 stateMachine.ChangeState(new PatrolState());
             }

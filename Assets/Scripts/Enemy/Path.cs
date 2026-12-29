@@ -1,9 +1,11 @@
-using NUnit.Framework;
+//using NUnit.Framework;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using Unity.AppUI.UI;
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -34,8 +36,12 @@ public class Path : MonoBehaviour
             GUIStyle labelStyle = new GUIStyle();
             labelStyle.fontSize = 30;
             labelStyle.normal.textColor = debugColour;
-            if (drawNumbers)
-                Handles.Label(waypoints[i].position, i.ToString(), labelStyle);
+
+            #if UNITY_EDITOR
+                if (drawNumbers)
+                    Handles.Label(waypoints[i].position, i.ToString(), labelStyle);
+            #endif
+
             //Draw Lines Between Points.
             if (i >= 1)
             {

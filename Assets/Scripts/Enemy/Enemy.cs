@@ -5,6 +5,15 @@ using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
 
+
+public enum EnemyType
+{
+    Robot,
+    Zombie,
+    Ghost,
+
+}
+
 public class Enemy : MonoBehaviour
 {
     private StateMachine stateMachine;
@@ -20,6 +29,40 @@ public class Enemy : MonoBehaviour
 
     public Path path;
     //public GameObject debugsphere;
+
+    [Header("Type")]
+    public EnemyType type;
+
+    [Header("Ataque de cerca (zombie)")]
+    public float chaseSpeed = 5.5f; //velocidad del zombie cuando persigue al jugador
+    public float hitDamage = 15f;   //daño que hace el zombie al jugador
+
+    [Header("Lanzar cosas (fantasma)")]
+    public float throwSpeed = 12f;      //velocidad del objeto lanzado
+
+    public BaseState CreateAttackState()
+    {
+        if (type == EnemyType.Robot)
+        {
+            return new AttackState();
+        }
+
+        else if (type == EnemyType.Zombie)
+        {
+            return new ChaseAttackState();
+        }
+        else if (type == EnemyType.Ghost)
+        {
+            return new ThrowAttackState();
+        }
+        else
+        {
+            return null;
+        }
+
+    }
+
+
 
     [Header("Health")]
     public float health;
@@ -41,6 +84,12 @@ public class Enemy : MonoBehaviour
     [SerializeField]
 
     private string currentState;
+
+
+
+
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -67,6 +116,16 @@ public class Enemy : MonoBehaviour
     public void TakeDamage(float damage)
     {
         health -= damage;
+        Vector3 target = player.transform.position;
+        target.y = transform.position.y;
+        transform.LookAt(target);
+
+        EnemyHealthBar bar = GetComponentInChildren<EnemyHealthBar>();
+
+        if (bar != null)
+        {
+            bar.TakeDamage();
+        }
 
         if (health <= 0)
         {
@@ -77,7 +136,14 @@ public class Enemy : MonoBehaviour
 
     public void onDeath()
     {
-        Destroy(gameObject);
+        if (type == EnemyType.Zombie)
+        {
+            GetComponent<EnemyAnimation>().Die();   //Cae y luego desaparece
+        }
+        else
+        {
+            Destroy(gameObject);                    //Destrruye el enemigo sin animación
+        }
     }
 
 
@@ -95,7 +161,9 @@ public class Enemy : MonoBehaviour
 
                 if (angleToPlayer >= -fieldofView && angleToPlayer <= fieldofView)
                 {
-                    Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight), targetDirection);
+                    //Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight), targetDirection);
+                    Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight) + (transform.forward * 0.55f), targetDirection);
+
                     RaycastHit hitInfo = new RaycastHit();
                     if(Physics.Raycast(ray, out hitInfo, sightDistance))
                     {

@@ -53,11 +53,27 @@ public class Weapon : MonoBehaviour
         // Check to see what we hit 
         trail.transform.position = hit.point;
 
-        if(hit.collider.CompareTag("Enemy"))
+        if (hit.collider == null)
         {
-            Enemy enemy = hit.transform.root.GetComponent<Enemy>();
-            enemy.TakeDamage(damage);
+            Destroy(trail.gameObject);
+            yield break;
         }
+
+        if (hit.collider.CompareTag("Enemy"))
+        {
+            //Enemy enemy = hit.transform.root.GetComponent<Enemy>();
+            Enemy enemy = hit.collider.GetComponentInParent<Enemy>();
+            enemy.TakeDamage(damage);
+            GameObject sparks = Instantiate(hitEffect, hit.point, Quaternion.identity);
+
+            foreach (ParticleSystem particles in sparks.GetComponentsInChildren<ParticleSystem>())
+            {
+                ParticleSystem.MainModule main = particles.main;
+                main.startColor = Color.red;
+                main.startSizeMultiplier *= 0.3f;
+            }
+        }
+
 
         else
         {
