@@ -116,6 +116,12 @@ public class Enemy : MonoBehaviour
     public void TakeDamage(float damage)
     {
         health -= damage;
+        EnemyHealthBar bar = GetComponentInChildren<EnemyHealthBar>();
+
+        if (bar != null)
+        {
+            bar.TakeDamage();
+        }
 
         if (health <= 0)
         {
@@ -127,6 +133,8 @@ public class Enemy : MonoBehaviour
     public void onDeath()
     {
         Destroy(gameObject);
+        EnemyAnimation anim = GetComponent<EnemyAnimation>();
+        if (anim != null) anim.Die();
     }
 
 

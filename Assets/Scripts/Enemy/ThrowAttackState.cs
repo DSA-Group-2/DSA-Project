@@ -62,5 +62,6 @@ public class ThrowAttackState : BaseState
 
         Debug.Log("Throw");
         throwTimer = 0f;
+        enemy.GetComponent<EnemyAnimation>().Attack();
     }
 }

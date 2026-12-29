@@ -67,5 +67,6 @@ public class ChaseAttackState : BaseState
 
         Debug.Log("Hit");
         hitTimer = 0f;
+        enemy.GetComponent<EnemyAnimation>().Attack();
     }
 }
