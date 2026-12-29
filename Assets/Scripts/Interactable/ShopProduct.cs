@@ -52,6 +52,11 @@ public class ShopProduct : Interactable
         // copia del producto: el original se queda en la balda
         GameObject copy = Instantiate(gameObject, transform.parent);        // crear copia del objeto comprado
         Destroy(copy.GetComponent<ShopProduct>());      // quitarle este script, no lo borra
+        Pickup pick = copy.AddComponent<Pickup>();              // hay que añadirle el script pickup antes de tirarlo
+        pick.id = productId;                                    
+        pick.promptMessage = "Coger producto";
+        copy.layer = LayerMask.NameToLayer("Interactable");      // la layer interactable
+        copy.GetComponent<Collider>().enabled = true;            // el collider encendido
 
         Vector3 front = transform.localPosition;        // posición de balda hacia delante
         front.z = 0.28f;
