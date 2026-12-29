@@ -1,10 +1,10 @@
 using System.Collections;
+using System.Net;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Networking;
-
+using UnityEngine.UI;   // para Image
 
 public class Inventory : MonoBehaviour
 {
@@ -13,21 +13,35 @@ public class Inventory : MonoBehaviour
     private bool isOpen;
 
     public float coins;
-    public string uri = "http://localhost:8080/dsaApp";  // por ahora (he tenido que crear tunel)
-    public string username = "ElChavalPeca";   // de prueba
+    public string uri = "http://localhost:8080/dsaApp";
+    public string username = "ElChavalPeca";
+    public Transform grid;      // el objeto Grid padre de los huecos
+
+
 
     [System.Serializable]
     public class Item
     {
-        public string name;     // lo que se ve
-        public string id;       // código de la tienda
-        public int count;       // cuántos tengo
+        public string name;
+        public Sprite icon;
+        public string id;
+        public int count;    
     }
-
-    public Item[] items;
+    public Item[] InventoryItems;
     public TextMeshProUGUI itemsText;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [System.Serializable]
+    public class ServerItems  
+    {
+        public int B1, B2, B3, C1, C2, D1, D2, D3;
+    }
+    [System.Serializable]
+    public class InventoryUser  // respuesta server
+    {
+        public float dinero;
+        public ServerItems inventario;
+    }
+
     void Start()
     {
         input = GetComponent<InputManager>();
@@ -35,20 +49,19 @@ public class Inventory : MonoBehaviour
         StartCoroutine(GetRequest(uri + "/user/" + username));
     }
 
-    // Update is called once per frame
     void Update()
     {
-        if ((Keyboard.current.tabKey.wasPressedThisFrame) && (isOpen == false) && input.enabled)
+        if (Keyboard.current.tabKey.wasPressedThisFrame && isOpen == false && input.enabled)
         {
             isOpen = true;
-            panel.SetActive(isOpen);
-            input.enabled = false;      // apago los controles
+            panel.SetActive(true);
+            input.enabled = false;
         }
-        else if ((Keyboard.current.tabKey.wasPressedThisFrame) && (isOpen == true))
+        else if (Keyboard.current.tabKey.wasPressedThisFrame && isOpen == true)
         {
             isOpen = false;
-            panel.SetActive(isOpen);
-            input.enabled = true;       // los enciendo
+            panel.SetActive(false);
+            input.enabled = true;
         }
 
         if (isOpen) Refresh();
@@ -56,16 +69,44 @@ public class Inventory : MonoBehaviour
 
     void Refresh()
     {
-        itemsText.text = "";
-        foreach (Item item in items)
-            if (item.count > 0)
-                itemsText.text += item.name + " x" + item.count + "\n";
+        itemsText.text = "Monedas: " + coins;
+
+        int slot = 0;
+        foreach (Item item in InventoryItems)
+        {
+            if (item.count <= 0) continue;
+            if (slot >= grid.childCount) break;
+
+            Transform hueco = grid.GetChild(slot);
+            Image icon = hueco.Find("Icon").GetComponent<Image>();
+            icon.sprite = item.icon;
+            icon.enabled = true;                    // se ve el icono
+            hueco.Find("Count").GetComponent<TMP_Text>().text = "x" + item.count;
+            slot++;
+        }
+
+        for (int i = slot; i < grid.childCount; i++)
+        {
+            Transform hueco = grid.GetChild(i);
+            hueco.Find("Icon").GetComponent<Image>().enabled = false;   // hueco vacío
+            hueco.Find("Count").GetComponent<TMP_Text>().text = "";
+        }
     }
-    IEnumerator GetRequest(string uri)  // https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/networking/unitywebrequest/get
+
+    public void Add(string id)      // recorro los objetos hasta encontrar el id que quiero y le sumo 1.
+    {
+        foreach (Item item in InventoryItems)
+            if (item.id == id)
+            {
+                item.count++;
+                return;
+            }
+    }
+
+    IEnumerator GetRequest(string uri)
     {
         using (UnityWebRequest webRequest = UnityWebRequest.Get(uri))
         {
-            // Request and wait for the desired page.
             yield return webRequest.SendWebRequest();
 
             string[] pages = uri.Split('/');
@@ -83,7 +124,16 @@ public class Inventory : MonoBehaviour
                     break;
                 case UnityWebRequest.Result.Success:
                     Debug.Log(pages[page] + ":\nReceived: " + webRequest.downloadHandler.text);
-                    coins = JsonUtility.FromJson<ShopUser>(webRequest.downloadHandler.text).dinero;
+                    InventoryUser user = JsonUtility.FromJson<InventoryUser>(webRequest.downloadHandler.text);
+                    coins = user.dinero;
+                    InventoryItems[0].count = user.inventario.B1;   // botiqun
+                    InventoryItems[1].count = user.inventario.B2;   // granada
+                    InventoryItems[2].count = user.inventario.B3;   // granada de humo
+                    InventoryItems[3].count = user.inventario.C1;   // espada
+                    InventoryItems[4].count = user.inventario.C2;   // cargador
+                    InventoryItems[5].count = user.inventario.D1;   // mejora de linterna
+                    InventoryItems[6].count = user.inventario.D2;   // pistola laser
+                    InventoryItems[7].count = user.inventario.D3;   // gafas nocturnas
                     break;
             }
         }
