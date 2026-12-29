@@ -15,6 +15,7 @@ public class SearchState : BaseState
         if(enemy.CanSeePlayer())
         {
             stateMachine.ChangeState(enemy.CreateAttackState());
+            return;
         }
 
 
