@@ -48,11 +48,15 @@ public class EnemyAnimation : MonoBehaviour
     //La llama Enemy (onDeath) para que el zombie muera con animación.
     public void Die()
     {
-        if (enemy.type != EnemyType.Zombie) return;    //solo el zombie tiene animación de morir
+        //Primer proceso de parar el zombie y sus componentes para que no pueda moverse ni atacar.
+        enabled = false;                                    
+        enemy.enabled = false;                              
+        GetComponent<StateMachine>().enabled = false;       
+        enemy.Agent.enabled = false;                        
+        GetComponent<CapsuleCollider>().enabled = false;    
 
-        animator.transform.SetParent(null);     //soltamos el modelo para que no se borre con el enemigo
         Play("Death", 0f);
-        Destroy(animator.gameObject, 6f);
+        Destroy(gameObject, 2.5f);
     }
 
     private void Play(string animationName, float startTime)

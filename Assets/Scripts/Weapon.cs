@@ -63,6 +63,14 @@ public class Weapon : MonoBehaviour
         {
             Enemy enemy = hit.transform.root.GetComponent<Enemy>();
             enemy.TakeDamage(damage);
+            GameObject sparks = Instantiate(hitEffect, hit.point, Quaternion.identity);
+
+            foreach (ParticleSystem particles in sparks.GetComponentsInChildren<ParticleSystem>())
+            {
+                ParticleSystem.MainModule main = particles.main;
+                main.startColor = Color.red;
+                main.startSizeMultiplier *= 0.3f;
+            }
         }
 
 

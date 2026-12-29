@@ -132,9 +132,14 @@ public class Enemy : MonoBehaviour
 
     public void onDeath()
     {
-        Destroy(gameObject);
-        EnemyAnimation anim = GetComponent<EnemyAnimation>();
-        if (anim != null) anim.Die();
+        if (type == EnemyType.Zombie)
+        {
+            GetComponent<EnemyAnimation>().Die();   //Cae y luego desaparece
+        }
+        else
+        {
+            Destroy(gameObject);                    //Destrruye el enemigo sin animación
+        }
     }
 
 

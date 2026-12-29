@@ -37,9 +37,9 @@ public class EnemyHealthBar : MonoBehaviour
         UpdateHealthUI();
 
         durationTimer += Time.deltaTime;
-        GetComponent<Canvas>().enabled = durationTimer < duration;
-
+        GetComponent<Canvas>().enabled = durationTimer < duration || Vector3.Distance(Camera.main.transform.position, enemy.transform.position) < 3f;
         transform.rotation = Camera.main.transform.rotation; //Para que siempre podamos ver la barra de vida desde cualquier ángulo.
+        transform.position = enemy.transform.position + Vector3.up * 0.7f - Camera.main.transform.forward * 0.4f;
     }
 
     public void UpdateHealthUI()
