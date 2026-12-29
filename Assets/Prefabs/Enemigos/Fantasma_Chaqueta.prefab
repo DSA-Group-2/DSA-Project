@@ -882,8 +882,8 @@ MonoBehaviour:
   hitDamage: 6
   throwSpeed: 12
   health: 60
-  sightDistance: 10
-  fieldofView: 60
+  sightDistance: 9
+  fieldofView: 75
   eyeHeight: 0.6
   gunBarrel: {fileID: 8968304284557799516}
   fireRate: 2

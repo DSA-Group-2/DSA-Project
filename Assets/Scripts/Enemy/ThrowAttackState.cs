@@ -41,7 +41,7 @@ public class ThrowAttackState : BaseState
         else
         {
             losePlayerTimer += Time.deltaTime;
-            if (losePlayerTimer > 8)
+            if (losePlayerTimer > 4)
             {
                 //Change to search state
                 stateMachine.ChangeState(new SearchState());

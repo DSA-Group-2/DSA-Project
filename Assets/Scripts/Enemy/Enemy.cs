@@ -116,6 +116,10 @@ public class Enemy : MonoBehaviour
     public void TakeDamage(float damage)
     {
         health -= damage;
+        Vector3 target = player.transform.position;
+        target.y = transform.position.y;
+        transform.LookAt(target);
+
         EnemyHealthBar bar = GetComponentInChildren<EnemyHealthBar>();
 
         if (bar != null)

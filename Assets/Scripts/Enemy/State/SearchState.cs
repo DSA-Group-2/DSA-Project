@@ -31,7 +31,7 @@ public class SearchState : BaseState
                 moveTimer = 0f;
             }
 
-            if (searchTimer > 10)
+            if (searchTimer > 6)
             {
                 stateMachine.ChangeState(new PatrolState());
             }
