@@ -89,7 +89,7 @@ MonoBehaviour:
   m_OverrideTileSize: 0
   m_TileSize: 256
   m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.2
+  m_VoxelSize: 0.13333334
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: 27bb0258e554f5548b2d6a8f5ec9507d, type: 2}
   m_BuildHeightMesh: 0
@@ -110,6 +110,7 @@ MonoBehaviour:
   chaseSpeed: 5.5
   hitDamage: 15
   throwSpeed: 12
+  attackDistance: 2
   health: 0
   sightDistance: 20
   fieldofView: 85
@@ -161,7 +162,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 3.4809303, y: 0.51405, z: -45.519268}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2, y: 1.2, z: 1.2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2878848300094438206}
@@ -209,6 +210,7 @@ MonoBehaviour:
   chaseSpeed: 4.5
   hitDamage: 6
   throwSpeed: 12
+  attackDistance: 2
   health: 100
   sightDistance: 10
   fieldofView: 60

@@ -43,6 +43,7 @@ public class PlayerHealth : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Time.timeScale = 1f;
         panelGameOver.SetActive(false);
         health = maxHealth;
         //overlay.color = new Color(overlay.color.r, overlay.color.g, overlay.color.b, 0);
