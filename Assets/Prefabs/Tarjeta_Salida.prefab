@@ -68,7 +68,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TarjetaSalida
   useEvents: 0
-  promptMessage: YOU WON!
+  promptMessage: Pick up exit card
 --- !u!1001 &7100000000000000005
 PrefabInstance:
   m_ObjectHideFlags: 0

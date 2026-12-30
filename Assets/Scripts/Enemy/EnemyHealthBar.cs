@@ -17,6 +17,9 @@ public class EnemyHealthBar : MonoBehaviour
     public Image backHealthBar;
     public TextMeshProUGUI healthText;
 
+    public float barHeight = 0.7f;     //altura de la barra
+    public float barForward = 0.4f;    //cuánto sale hacia el jugador la barra de vida
+
     [Header("Show Bar")]
     public float duration = 3f;
 
@@ -39,7 +42,8 @@ public class EnemyHealthBar : MonoBehaviour
         durationTimer += Time.deltaTime;
         GetComponent<Canvas>().enabled = durationTimer < duration || Vector3.Distance(Camera.main.transform.position, enemy.transform.position) < 3f;
         transform.rotation = Camera.main.transform.rotation; //Para que siempre podamos ver la barra de vida desde cualquier ángulo.
-        transform.position = enemy.transform.position + Vector3.up * 0.7f - Camera.main.transform.forward * 0.4f;
+        //transform.position = enemy.transform.position + Vector3.up * 0.7f - Camera.main.transform.forward * 0.4f;
+        transform.position = enemy.transform.position + Vector3.up * barHeight - Camera.main.transform.forward * barForward;
     }
 
     public void UpdateHealthUI()
