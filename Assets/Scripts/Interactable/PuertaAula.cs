@@ -4,6 +4,7 @@ public class PuertaAula : Interactable
 {
     public float openAngle = -85f;
     public float speed = 180f;
+    public bool startsOpen = false;    //Saber si empiza abierta
 
     private bool isOpen;
     private Quaternion closedRot;
@@ -14,7 +15,7 @@ public class PuertaAula : Interactable
         closedRot = transform.localRotation;
         openRot = closedRot * Quaternion.Euler(0, openAngle, 0);
 
-        promptMessage = "Abrir puerta";
+        promptMessage = startsOpen ? "Cerrar puerta" : "Abrir puerta";
     }
 
     void Update()
@@ -31,6 +32,6 @@ public class PuertaAula : Interactable
     {
         isOpen = !isOpen;
 
-        promptMessage = isOpen ? "Cerrar puerta" : "Abrir puerta";
+        promptMessage = (isOpen != startsOpen) ? "Cerrar puerta" : "Abrir puerta";
     }
 }
