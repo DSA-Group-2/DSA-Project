@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class PlayerHealth : MonoBehaviour
@@ -15,6 +16,9 @@ public class PlayerHealth : MonoBehaviour
     private float lerpTimer;
 
     private float holdTimer;
+
+    [Header("Game Over")]
+    public GameObject panelGameOver;
 
     [Header("Health Bar")]
     public float maxHealth = 100;
@@ -39,6 +43,7 @@ public class PlayerHealth : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        panelGameOver.SetActive(false);
         health = maxHealth;
         //overlay.color = new Color(overlay.color.r, overlay.color.g, overlay.color.b, 0);
         if (globalVolume != null)
@@ -58,6 +63,15 @@ public class PlayerHealth : MonoBehaviour
     {
         health = Mathf.Clamp(health, 0, maxHealth);
         UpdateHealthUI();
+
+
+        if (health <= 0)
+        {
+            panelGameOver.SetActive(true);
+            GetComponent<InputManager>().enabled = false;
+            Time.timeScale = 0f;
+        }
+
 
         if (Keyboard.current.gKey.isPressed)
         {
@@ -117,6 +131,12 @@ public class PlayerHealth : MonoBehaviour
             RestoreHealth(30);
     }
 
+
+    public void Retry()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
 
     public void UpdateHealthUI()
     {
