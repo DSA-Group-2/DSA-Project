@@ -40,6 +40,8 @@ public class Enemy : MonoBehaviour
     [Header("Lanzar cosas (fantasma)")]
     public float throwSpeed = 12f;      //velocidad del objeto lanzado
 
+    public float attackDistance = 2f; //Distancia a la que el enemigo puede atacar al jugador
+
     public BaseState CreateAttackState()
     {
         if (type == EnemyType.Robot)
