@@ -74,7 +74,8 @@ public class PlayerHealth : MonoBehaviour
         }
 
 
-        if (Keyboard.current.gKey.isPressed)
+        //if (Keyboard.current.gKey.isPressed)
+        if (Keyboard.current != null && Keyboard.current.gKey.isPressed)
         {
             holdTimer += Time.deltaTime;
             if (holdTimer >= 3f)    // durante 3 segundos

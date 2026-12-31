@@ -54,13 +54,15 @@ public class Inventory : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.tabKey.wasPressedThisFrame && isOpen == false && input.enabled)
+        //if (Keyboard.current.tabKey.wasPressedThisFrame && isOpen == false && input.enabled)
+        if (Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame && isOpen == false && input.enabled)
         {
             isOpen = true;
             panel.SetActive(true);
             input.enabled = false;
         }
-        else if (Keyboard.current.tabKey.wasPressedThisFrame && isOpen == true)
+        //else if (Keyboard.current.tabKey.wasPressedThisFrame && isOpen == true)
+        else if (Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame && isOpen == true)
         {
             isOpen = false;
             panel.SetActive(false);
