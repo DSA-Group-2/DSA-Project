@@ -41,7 +41,10 @@ public class ChaseAttackState : BaseState
             }
 
             float distance = Vector3.Distance(enemy.transform.position, enemy.Player.transform.position);
-            if (distance < 2f && hitTimer > enemy.fireRate)
+
+            //if (distance < 2f && hitTimer > enemy.fireRate)
+
+            if (distance < enemy.attackDistance && hitTimer > enemy.fireRate)
             {
                 Hit();
             }

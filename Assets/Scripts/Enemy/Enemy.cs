@@ -40,6 +40,8 @@ public class Enemy : MonoBehaviour
     [Header("Lanzar cosas (fantasma)")]
     public float throwSpeed = 12f;      //velocidad del objeto lanzado
 
+    public float attackDistance = 2f; //Distancia a la que el enemigo puede atacar al jugador
+
     public BaseState CreateAttackState()
     {
         if (type == EnemyType.Robot)
@@ -162,7 +164,9 @@ public class Enemy : MonoBehaviour
                 if (angleToPlayer >= -fieldofView && angleToPlayer <= fieldofView)
                 {
                     //Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight), targetDirection);
-                    Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight) + (transform.forward * 0.55f), targetDirection);
+                    //Ray ray = new Ray(transform.position + (Vector3.up * eyeHeight) + (transform.forward * 0.55f), targetDirection);
+                    Vector3 eyes = transform.position + (Vector3.up * eyeHeight) + (transform.forward * 0.4f);
+                    Ray ray = new Ray(eyes, player.transform.position - eyes);
 
                     RaycastHit hitInfo = new RaycastHit();
                     if(Physics.Raycast(ray, out hitInfo, sightDistance))
