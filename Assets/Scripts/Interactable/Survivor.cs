@@ -44,7 +44,7 @@ public class Survivor : Interactable
 
     protected override void Interact()
     {
-        bubble.SetActive(true);         
+        bubble.SetActive(true);
         look.LookTowards(bubble.transform.position);
         Show(0);
     }
