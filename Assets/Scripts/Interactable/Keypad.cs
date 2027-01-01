@@ -22,11 +22,5 @@ public class Keypad : Interactable
 
         doorOpen =!doorOpen;
         Door.GetComponent<Animator>().SetBool("isOpened", doorOpen);
-
-
     }
-
-
-
-
 }
