@@ -12,6 +12,13 @@ public class Inventory : MonoBehaviour
     private InputManager input;
     private bool isOpen;
 
+    public string SelectedItemId { get; private set; }
+
+    private Image[] slotBackgrounds;
+    private Color[] originalColors;
+
+    public Color selectedColor = Color.green;
+
     public float coins;
 
     [System.NonSerialized] public string uri = "https://dsa2.upc.edu/dsaApp";
@@ -49,6 +56,7 @@ public class Inventory : MonoBehaviour
     {
         input = GetComponent<InputManager>();
         panel.SetActive(false);
+        SetupSlots();
         StartCoroutine(GetRequest(uri + "/user/" + username));
     }
 
@@ -87,11 +95,20 @@ public class Inventory : MonoBehaviour
             icon.sprite = item.icon;
             icon.enabled = true;                    // se ve el icono
             hueco.Find("Count").GetComponent<TMP_Text>().text = "x" + item.count;
+            if (slotBackgrounds[slot] != null)
+            {
+                slotBackgrounds[slot].color =
+                    item.id == SelectedItemId
+                    ? selectedColor
+                    : originalColors[slot];
+            }
             slot++;
         }
 
         for (int i = slot; i < grid.childCount; i++)
         {
+            if (slotBackgrounds[i] != null)
+                slotBackgrounds[i].color = originalColors[i];
             Transform hueco = grid.GetChild(i);
             hueco.Find("Icon").GetComponent<Image>().enabled = false;   // hueco vac�o
             hueco.Find("Count").GetComponent<TMP_Text>().text = "";
@@ -110,16 +127,85 @@ public class Inventory : MonoBehaviour
 
     public bool Remove(string id)
     {
+        return Remove(id, true);
+    }
+
+    public bool Remove(string id, bool syncWithServer)
+    {
         foreach (Item item in InventoryItems)
         {
             if (item.id == id && item.count > 0)
             {
                 item.count--;
-                StartCoroutine(RemoveItem(id));
+
+                if (syncWithServer)
+                {
+                    StartCoroutine(RemoveItem(id));
+                }
+
                 return true;
             }
         }
+
         return false;
+    }
+
+    public void SelectSlot(int slotIndex)
+    {
+        if (!isOpen)
+            return;
+
+        int slot = 0;
+
+        foreach (Item item in InventoryItems)
+        {
+            if (item.count <= 0)
+                continue;
+
+            if (slot == slotIndex)
+            {
+                SelectedItemId = item.id;
+
+                Debug.Log("Objeto seleccionado: " + item.name +
+                          " ID: " + item.id);
+
+                Refresh();
+                return;
+            }
+
+            slot++;
+        }
+    }
+
+    void SetupSlots()
+    {
+        slotBackgrounds = new Image[grid.childCount];
+        originalColors = new Color[grid.childCount];
+
+        for (int i = 0; i < grid.childCount; i++)
+        {
+            int slotIndex = i;
+
+            Transform hueco = grid.GetChild(i);
+
+            Image background = hueco.GetComponent<Image>();
+
+            slotBackgrounds[i] = background;
+
+            if (background != null)
+                originalColors[i] = background.color;
+
+            Button button = hueco.GetComponent<Button>();
+
+            if (button == null)
+            {
+                button = hueco.gameObject.AddComponent<Button>();
+                button.targetGraphic = background;
+                button.transition = Selectable.Transition.None;
+            }
+
+            button.onClick.AddListener(() => SelectSlot(slotIndex));
+        }
     }
 
     IEnumerator RemoveItem(string id)
