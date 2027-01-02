@@ -11,6 +11,8 @@ public class GrenadeController : MonoBehaviour
 
     public bool testMode = false;
 
+    public Transform grenadeSpawnPoint;
+
     private InputManager input;
     private Inventory inventory;
 
@@ -53,9 +55,7 @@ public class GrenadeController : MonoBehaviour
             return;
         }
 
-        Vector3 spawnPosition =
-            playerCamera.transform.position +
-            playerCamera.transform.forward * 0.8f;
+        Vector3 spawnPosition = grenadeSpawnPoint.position;
 
         GameObject grenade = Instantiate(
             grenadePrefab,

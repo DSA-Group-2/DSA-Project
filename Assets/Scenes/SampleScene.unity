@@ -2462,8 +2462,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 9471.624
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 9471.624
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -2936,8 +2936,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 493.4546
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 493.4546
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -3403,8 +3403,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -5839,8 +5839,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12773.412
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12773.412
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -7598,8 +7598,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 737.7673
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 737.7673
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -8511,8 +8511,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 442.67297
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 442.67297
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -9860,8 +9860,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 311464.03
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 311464.03
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -10210,8 +10210,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 493.4546
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 493.4546
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -11432,8 +11432,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -11626,8 +11626,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 21846.764
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 21846.764
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -14074,8 +14074,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1141.631
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1141.631
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -14524,8 +14524,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 20534.73
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 20534.73
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -14666,7 +14666,7 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
+      propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: edb84a1c83ac7584f9a224dd10d9f54a, type: 2}
     - target: {fileID: 919132149155446097, guid: 2c35cabf76e3986419f96d7d282aea5c, type: 3}
@@ -15469,8 +15469,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 19425.766
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 19425.766
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -16325,8 +16325,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -17104,8 +17104,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 442.67297
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 442.67297
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -18229,8 +18229,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.836
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.836
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -18423,8 +18423,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 28761.115
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 28761.115
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -19457,8 +19457,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 737.7673
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 737.7673
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -21026,8 +21026,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -22198,8 +22198,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 9478.08
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 9478.08
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -25318,8 +25318,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 493.4546
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 493.4546
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -25621,8 +25621,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 39726.094
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 39726.094
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -27967,8 +27967,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 28408.309
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 28408.309
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -28551,8 +28551,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 7108.078
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 7108.078
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -32324,7 +32324,7 @@ PrefabInstance:
       value: Pantalla (2)
       objectReference: {fileID: 0}
     - target: {fileID: 3428891191482809866, guid: 2eacf1d83ef9d814fabfcc487afb6738, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
+      propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: -3210239376923592072, guid: 2eacf1d83ef9d814fabfcc487afb6738, type: 3}
     m_RemovedComponents: []
@@ -33385,8 +33385,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -34025,8 +34025,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 4061.6296
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 4061.6296
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -35183,8 +35183,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71108.23
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71108.23
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -36459,8 +36459,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 4738.5273
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 4738.5273
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -37284,8 +37284,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 3802.5396
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 3802.5396
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -39742,8 +39742,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.93
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.93
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -39936,8 +39936,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 483.39597
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 483.39597
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -41843,8 +41843,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 307316.47
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 307316.47
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -45136,8 +45136,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -47425,8 +47425,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 3744.7952
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 3744.7952
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -47640,8 +47640,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -47861,8 +47861,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -50322,8 +50322,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 8390.368
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 8390.368
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -50691,8 +50691,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -51448,7 +51448,7 @@ PrefabInstance:
       value: Pantalla (1)
       objectReference: {fileID: 0}
     - target: {fileID: 3428891191482809866, guid: 2eacf1d83ef9d814fabfcc487afb6738, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
+      propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: -3210239376923592072, guid: 2eacf1d83ef9d814fabfcc487afb6738, type: 3}
     m_RemovedComponents: []
@@ -51825,8 +51825,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 442.67303
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 442.67303
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -52009,8 +52009,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 86005.805
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 86005.805
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -52297,8 +52297,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 442.67297
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 442.67297
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -55684,8 +55684,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 21942.55
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 21942.55
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -56933,8 +56933,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 45062.168
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 45062.168
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -57223,8 +57223,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1725.1599
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1725.1599
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -58820,8 +58820,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 4715.4204
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 4715.4204
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -60173,8 +60173,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 7090.118
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 7090.118
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -60504,8 +60504,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -63558,8 +63558,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6932.415
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6932.415
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -63777,8 +63777,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1450.8015
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1450.8015
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -64343,8 +64343,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 195.0169
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 195.0169
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -64730,8 +64730,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6947.4253
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6947.4253
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -65314,8 +65314,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 3732.7505
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 3732.7505
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -65535,8 +65535,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.836
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.836
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -65812,8 +65812,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -66646,8 +66646,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 2606.4102
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 2606.4102
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -67202,8 +67202,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 86005.83
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 86005.83
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -68386,8 +68386,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 13133.492
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 13133.492
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -68622,8 +68622,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 2606.4102
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 2606.4102
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -68816,8 +68816,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -69497,8 +69497,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 17.382877
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 17.382877
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -70898,8 +70898,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 39726.094
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 39726.094
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -72411,8 +72411,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6809.1216
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6809.1216
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -74720,8 +74720,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 3802.5466
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 3802.5466
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -74954,8 +74954,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 2606.4102
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 2606.4102
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -76122,8 +76122,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.88
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.88
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -77824,8 +77824,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -78418,8 +78418,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 21159.324
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 21159.324
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -81814,8 +81814,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6932.4155
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6932.4155
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -82801,8 +82801,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 39726.094
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 39726.094
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -83005,8 +83005,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12527.256
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12527.256
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -84387,8 +84387,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 90222.86
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 90222.86
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -85960,7 +85960,7 @@ PrefabInstance:
       value: -4.47654
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
@@ -86000,19 +86000,19 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2007239146302317665, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
@@ -87100,7 +87100,7 @@ PrefabInstance:
       value: 7.7019567
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
@@ -87140,19 +87140,19 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4207383940397388087, guid: da6f861ef73380c42a1298543185b7e1, type: 3}
@@ -89747,8 +89747,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 17.41467
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 17.41467
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -91877,8 +91877,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 3257.6191
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 3257.6191
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -94168,8 +94168,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 70409.09
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 70409.09
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -94569,8 +94569,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 58017.43
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 58017.43
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -95097,8 +95097,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.88
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.88
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -95338,8 +95338,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6570.893
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6570.893
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -95542,8 +95542,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12845.232
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12845.232
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -95969,8 +95969,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -103670,8 +103670,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 19425.766
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 19425.766
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -104745,8 +104745,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 11957.07
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 11957.07
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -105022,8 +105022,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 74.4453
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 74.4453
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -112221,8 +112221,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 63.999973
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 63.999973
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -112410,8 +112410,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 359.3942
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 359.3942
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -113327,8 +113327,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 493.4546
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 493.4546
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -114481,8 +114481,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12773.377
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12773.377
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -117198,8 +117198,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6932.4185
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6932.4185
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -118163,8 +118163,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 63.999958
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 63.999958
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -120521,8 +120521,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00002
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00002
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -120805,8 +120805,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 11957.07
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 11957.07
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -122636,8 +122636,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1725.1599
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1725.1599
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -122850,8 +122850,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -125264,8 +125264,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00001
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00001
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -125458,8 +125458,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.914
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.914
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -128566,8 +128566,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1141.631
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1141.631
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -128892,8 +128892,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1999.8662
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1999.8662
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -131549,8 +131549,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -134732,8 +134732,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12012.157
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12012.157
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -135084,8 +135084,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 45062.168
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 45062.168
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -136419,8 +136419,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1141.631
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1141.631
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -139190,8 +139190,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -140740,8 +140740,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.555
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.555
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -141104,8 +141104,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 737.7673
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 737.7673
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -145379,8 +145379,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -149576,8 +149576,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 11432.242
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 11432.242
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -149817,8 +149817,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 116053.35
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 116053.35
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -150046,8 +150046,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 21942.55
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 21942.55
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -151716,6 +151716,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 02ddae1b8c1b9f147ac32c6c456f94b8, type: 3}
+--- !u!1 &1183223519
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1183223520}
+  m_Layer: 0
+  m_Name: GrenadeSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1183223520
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1183223519}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.003, y: 0.048, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1329018722}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1183962555
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -151985,8 +152016,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00043
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00043
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -152598,8 +152629,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12821.438
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12821.438
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -152980,8 +153011,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.89
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.89
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -153363,8 +153394,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 195.01689
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 195.01689
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -154211,8 +154242,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00024
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00024
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -156087,8 +156118,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 442.67303
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 442.67303
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -156301,8 +156332,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 7108.076
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 7108.076
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -156531,8 +156562,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.836
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.836
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -157408,8 +157439,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12821.438
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12821.438
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -158787,8 +158818,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 4915.036
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 4915.036
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -165490,8 +165521,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.555
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.555
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -165963,8 +165994,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 7106.925
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 7106.925
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -170296,6 +170327,46 @@ MonoBehaviour:
   throwForce: 5
   upwardForce: 3
   testMode: 0
+  grenadeSpawnPoint: {fileID: 1183223520}
+--- !u!4 &1302678311 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1678662781732060448, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
+  m_PrefabInstance: {fileID: 8572680092259166591}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1302678315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1302678278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 618f66cef107c6440af77d530e9ea456, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerEquipment
+  swordInHand: {fileID: 2003471518}
+  grenadeInHand: {fileID: 1369592502}
+--- !u!114 &1302678316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1302678278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dd3e6edbb1c615428e67d03ec0e79db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwordAttack
+  swordInHand: {fileID: 2003471518}
+  playerCamera: {fileID: 330585545}
+  damage: 20
+  attackRange: 3
+  attackCooldown: 0.6
+  swingSound: {fileID: 8300000, guid: 54e6d5c840897aa449d05b54c3cadcd0, type: 3}
+  hitSound: {fileID: 8300000, guid: 669253cf1610fe547956d16e0e3a5946, type: 3}
+  hitEffect: {fileID: 1172734616930188899, guid: 9271d2ce07031a34aa65102af21647de, type: 3}
 --- !u!1001 &1305264595
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -172306,8 +172377,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 7108.076
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 7108.076
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -173206,8 +173277,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1878.2065
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1878.2065
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -174251,6 +174322,87 @@ Transform:
   m_Children: []
   m_Father: {fileID: 439750837}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1329018721
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1979871454}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.65
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_Name
+      value: GranadaMano
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1183223520}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c0551cf415176154391a521b7af595bd, type: 3}
+--- !u!4 &1329018722 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c0551cf415176154391a521b7af595bd, type: 3}
+  m_PrefabInstance: {fileID: 1329018721}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1329755470 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -7776140195516046236, guid: d320e460e57f28947ba34449569d82e8, type: 3}
@@ -178123,8 +178275,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 3802.5466
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 3802.5466
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -178401,8 +178553,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 4061.6296
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 4061.6296
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -179122,8 +179274,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 790.61096
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 790.61096
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -179428,6 +179580,11 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2197397572218888049, guid: b439753120bc2d345969bed3606ba45f, type: 3}
+--- !u!1 &1369592502 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c0551cf415176154391a521b7af595bd, type: 3}
+  m_PrefabInstance: {fileID: 1329018721}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1371857739
 GameObject:
   m_ObjectHideFlags: 0
@@ -179954,8 +180111,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.88
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.88
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -180752,8 +180909,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 24527.615
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 24527.615
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -184065,8 +184222,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 51489.145
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 51489.145
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -185767,8 +185924,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -186303,8 +186460,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 420795.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 420795.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -186792,8 +186949,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 11494.974
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 11494.974
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -188320,8 +188477,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 116668.1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 116668.1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -189510,8 +189667,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 420795.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 420795.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -190191,8 +190348,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00001
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00001
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -190488,8 +190645,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -193124,8 +193281,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 442.67303
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 442.67303
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -194066,8 +194223,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64798.23
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64798.23
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -194615,8 +194772,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 18.186123
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 18.186123
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -195032,8 +195189,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6814.2266
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6814.2266
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -195901,8 +196058,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -196095,8 +196252,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.836
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.836
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -196488,8 +196645,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1725.1599
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1725.1599
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -200118,8 +200275,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -201590,8 +201747,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 166171.73
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 166171.73
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -202347,8 +202504,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 9524.35
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 9524.35
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -202807,8 +202964,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 118733.586
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 118733.586
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -207345,8 +207502,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 901.2951
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 901.2951
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -210072,8 +210229,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 86005.805
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 86005.805
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -211483,8 +211640,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 17.465572
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 17.465572
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -211744,8 +211901,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 109.699135
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 109.699135
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -246265,8 +246422,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 74.4453
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 74.4453
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -247573,8 +247730,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -248523,8 +248680,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00003
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00003
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -249487,8 +249644,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -250003,8 +250160,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 308392.3
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 308392.3
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -250254,8 +250411,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6.9703865
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6.9703865
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -252957,8 +253114,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 21942.55
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 21942.55
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -253884,8 +254041,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 420794.47
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 420794.47
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -257628,8 +257785,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 6957.9824
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 6957.9824
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -258180,8 +258337,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 45062.168
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 45062.168
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -259324,8 +259481,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 13208.255
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 13208.255
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -262362,8 +262519,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00001
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00001
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -262886,8 +263043,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.555
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.555
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -263106,8 +263263,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.555
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.555
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -264797,8 +264954,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00004
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00004
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -267411,8 +267568,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12012.18
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12012.18
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -269749,8 +269906,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 11774.269
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 11774.269
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -272009,8 +272166,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 493.4546
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 493.4546
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -272925,8 +273082,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 12773.424
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 12773.424
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -273671,8 +273828,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 63.999958
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 63.999958
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -274277,8 +274434,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 7108.076
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 7108.076
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -275224,8 +275381,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -276417,8 +276574,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -277119,7 +277276,7 @@ PrefabInstance:
       value: 0.47984678
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -277159,19 +277316,19 @@ PrefabInstance:
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 512164352627987367, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -277271,19 +277428,19 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 862499166117359846, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[1]'
+      propertyPath: m_Materials.Array.data[1]
       value: 
       objectReference: {fileID: 2100000, guid: 2921ad4e892600e4f9f73ec69db2736f, type: 2}
     - target: {fileID: 862499166117359846, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[2]'
+      propertyPath: m_Materials.Array.data[2]
       value: 
       objectReference: {fileID: 2100000, guid: a1fc8007716179e4b952c48cd33fa73d, type: 2}
     - target: {fileID: 862499166117359846, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[3]'
+      propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: -9120408249682607014, guid: 5c11fe4b268985148ae2f2ea1ed0c98f, type: 3}
     - target: {fileID: 862499166117359846, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[4]'
+      propertyPath: m_Materials.Array.data[4]
       value: 
       objectReference: {fileID: -9120408249682607014, guid: 5c11fe4b268985148ae2f2ea1ed0c98f, type: 3}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -277631,11 +277788,11 @@ PrefabInstance:
       value: -0.57355934
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[1]'
+      propertyPath: m_SelectedFaces.Array.data[1]
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -277723,43 +277880,43 @@ PrefabInstance:
       value: 27
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[4]'
+      propertyPath: m_SelectedVertices.Array.data[4]
       value: 27
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[5]'
+      propertyPath: m_SelectedVertices.Array.data[5]
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[6]'
+      propertyPath: m_SelectedVertices.Array.data[6]
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[7]'
+      propertyPath: m_SelectedVertices.Array.data[7]
       value: 29
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[8]'
+      propertyPath: m_SelectedVertices.Array.data[8]
       value: 27
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[9]'
+      propertyPath: m_SelectedVertices.Array.data[9]
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 874179841111314479, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -278115,11 +278272,11 @@ PrefabInstance:
       value: 3.775428
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[1]'
+      propertyPath: m_SelectedFaces.Array.data[1]
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -278207,43 +278364,43 @@ PrefabInstance:
       value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 25
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 26
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 29
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[4]'
+      propertyPath: m_SelectedVertices.Array.data[4]
       value: 27
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[5]'
+      propertyPath: m_SelectedVertices.Array.data[5]
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[6]'
+      propertyPath: m_SelectedVertices.Array.data[6]
       value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[7]'
+      propertyPath: m_SelectedVertices.Array.data[7]
       value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[8]'
+      propertyPath: m_SelectedVertices.Array.data[8]
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[9]'
+      propertyPath: m_SelectedVertices.Array.data[9]
       value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 1035220806498587517, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -278443,7 +278600,7 @@ PrefabInstance:
       value: 11.78071
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -278483,19 +278640,19 @@ PrefabInstance:
       value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 1171202763447243298, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -278923,15 +279080,15 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 3739134517226738547, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[1]'
+      propertyPath: m_Materials.Array.data[1]
       value: 
       objectReference: {fileID: 2100000, guid: 2921ad4e892600e4f9f73ec69db2736f, type: 2}
     - target: {fileID: 3739134517226738547, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[2]'
+      propertyPath: m_Materials.Array.data[2]
       value: 
       objectReference: {fileID: 2100000, guid: a1fc8007716179e4b952c48cd33fa73d, type: 2}
     - target: {fileID: 3739134517226738547, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[3]'
+      propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: -9120408249682607014, guid: 5c11fe4b268985148ae2f2ea1ed0c98f, type: 3}
     - target: {fileID: 4247606775114916430, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -278967,19 +279124,19 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4676134487262096912, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[1]'
+      propertyPath: m_Materials.Array.data[1]
       value: 
       objectReference: {fileID: 2100000, guid: 2921ad4e892600e4f9f73ec69db2736f, type: 2}
     - target: {fileID: 4676134487262096912, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[2]'
+      propertyPath: m_Materials.Array.data[2]
       value: 
       objectReference: {fileID: 2100000, guid: a1fc8007716179e4b952c48cd33fa73d, type: 2}
     - target: {fileID: 4676134487262096912, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[3]'
+      propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: -9120408249682607014, guid: 5c11fe4b268985148ae2f2ea1ed0c98f, type: 3}
     - target: {fileID: 4676134487262096912, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[4]'
+      propertyPath: m_Materials.Array.data[4]
       value: 
       objectReference: {fileID: -9120408249682607014, guid: 5c11fe4b268985148ae2f2ea1ed0c98f, type: 3}
     - target: {fileID: 4676253051451927099, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -279191,7 +279348,7 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5913775895913283642, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_Materials.Array.data[3]'
+      propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: 2100000, guid: a1fc8007716179e4b952c48cd33fa73d, type: 2}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -279443,7 +279600,7 @@ PrefabInstance:
       value: 0.7867506
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedFaces.Array.data[0]'
+      propertyPath: m_SelectedFaces.Array.data[0]
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -279499,27 +279656,27 @@ PrefabInstance:
       value: 27
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[0]'
+      propertyPath: m_SelectedVertices.Array.data[0]
       value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[1]'
+      propertyPath: m_SelectedVertices.Array.data[1]
       value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[2]'
+      propertyPath: m_SelectedVertices.Array.data[2]
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[3]'
+      propertyPath: m_SelectedVertices.Array.data[3]
       value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[4]'
+      propertyPath: m_SelectedVertices.Array.data[4]
       value: 27
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
-      propertyPath: 'm_SelectedVertices.Array.data[5]'
+      propertyPath: m_SelectedVertices.Array.data[5]
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 5984695726990986567, guid: 10de79e4d818dfa4a979f9e505f3f407, type: 3}
@@ -281316,8 +281473,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 5721.216
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 5721.216
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -281775,8 +281932,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.89
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.89
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -282126,8 +282283,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 71802.93
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 71802.93
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -283036,8 +283193,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -287236,8 +287393,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 4061.6296
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 4061.6296
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -287420,8 +287577,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 790.61096
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 790.61096
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -287980,6 +288137,84 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 545cd55731eff024eb6415ebee0d8b12, type: 3}
+--- !u!1001 &1940539964
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1979871454}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.166
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.252
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.734
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.54357797
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.45642206
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49809736
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49809736
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 85
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -85
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_Name
+      value: EspadaMano
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+--- !u!4 &1940539965 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+  m_PrefabInstance: {fileID: 1940539964}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1940604661
 GameObject:
   m_ObjectHideFlags: 0
@@ -288755,8 +288990,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.89
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.89
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -289311,8 +289546,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -291844,6 +292079,58 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4107319614673086030, guid: d320e460e57f28947ba34449569d82e8, type: 3}
+--- !u!1 &1979871453
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1979871454}
+  - component: {fileID: 1979871455}
+  m_Layer: 0
+  m_Name: Equipamiento
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1979871454
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1979871453}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1940539965}
+  - {fileID: 1329018722}
+  m_Father: {fileID: 8572680092259166592}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1979871455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1979871453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df0c1e3395c97504f9a5fbcc642a77f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentBob
+  player: {fileID: 1302678311}
+  bobSpeed: 8
+  bobAmount: 0.025
+  breathingSpeed: 2
+  breathingAmount: 0.005
+  smooth: 10
 --- !u!1001 &1980064003
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -294716,8 +295003,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 19425.766
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 19425.766
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -296069,8 +296356,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 21450.176
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 21450.176
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -296158,6 +296445,11 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -58378510114579417, guid: 52c9f23eca06d02478b2e1c33b5db4de, type: 3}
+--- !u!1 &2003471518 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a9edf4577869e4b4fb166c157f74d893, type: 3}
+  m_PrefabInstance: {fileID: 1940539964}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2004808909
 GameObject:
   m_ObjectHideFlags: 0
@@ -298895,8 +299187,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 10210.98
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 10210.98
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -301597,8 +301889,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 822.8735
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 822.8735
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -301925,8 +302217,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 1
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -302453,8 +302745,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 166172.31
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 166172.31
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -305661,8 +305953,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 107489.9
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 107489.9
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -309021,8 +309313,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64.00001
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64.00001
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -311691,8 +311983,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 311463.53
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 311463.53
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -313185,8 +313477,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 11774.268
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 11774.268
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -313389,8 +313681,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 166172.31
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 166172.31
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -313771,8 +314063,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 493.4546
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 493.4546
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -314965,8 +315257,8 @@ Mesh:
   m_PreBakeTriangleCollisionMesh: 0
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 64
-  'm_MeshMetrics[1]': 1
+  m_MeshMetrics[0]: 64
+  m_MeshMetrics[1]: 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
     serializedVersion: 2
@@ -321223,7 +321515,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 675131259360877141, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1979871454}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5234719629300966688, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
       insertIndex: -1
@@ -321255,10 +321550,21 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5234719629300966688, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1302678310}
+    - targetCorrespondingSourceObject: {fileID: 5234719629300966688, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1302678315}
+    - targetCorrespondingSourceObject: {fileID: 5234719629300966688, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1302678316}
     - targetCorrespondingSourceObject: {fileID: 4673046878487985693, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2073125793}
   m_SourcePrefab: {fileID: 100100000, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
+--- !u!4 &8572680092259166592 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 675131259360877141, guid: 6e060cbe6f151ff41830f8d657b59d26, type: 3}
+  m_PrefabInstance: {fileID: 8572680092259166591}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &8603545703520203979
 GameObject:
   m_ObjectHideFlags: 0
